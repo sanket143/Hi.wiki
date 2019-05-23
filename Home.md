@@ -1,6 +1,6 @@
 Welcome to Hi-Wiki :wave:
 
-Hi is a domain-specific programming language which is designed to provide rich interaction with websites.
+Hi is a domain-specific programming language which is designed to provide rich interaction with websites. 
 
 First Pre-Release Goals
 - Arithmetic Operations on Numbers and String Manipulation methods
